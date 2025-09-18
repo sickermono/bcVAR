@@ -1,0 +1,6 @@
+export(bcVAR)
+
+import("vars")
+importFrom("stats", "lm.fit")
+
+
